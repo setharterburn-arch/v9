@@ -1,0 +1,68 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("POSTGRES_PRISMA_URL") // Uses connection pooling
+  directUrl = env("POSTGRES_URL_NON_POOLING") // Uses direct connection
+}
+
+model User {
+  id             String   @id @default(uuid())
+  email          String   @unique
+  passwordHash   String
+  isPremium      Boolean  @default(false)
+  scansUsed      Int      @default(0) // Reset periodically, or lifetime for free users? Plan says "20 free scans".
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  
+  collection     Card[]
+}
+
+model Card {
+  id             String   @id @default(uuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id])
+  
+  justtcgId      String   // ID from the external API
+  name           String
+  setName        String?
+  rarity         String?
+  imageUrl       String?
+  priceAtAdd     Float?   // Store the price when they added it
+  condition      String?  // NM, LP, etc.
+  
+  createdAt      DateTime @default(now())
+}
+
+// The Master Database of all Pokemon Cards
+model PokemonCard {
+  id              String @id // e.g. "xy1-1"
+  name            String
+  supertype       String?
+  subtypes        String? // stored as JSON
+  hp              String?
+  types           String? // stored as JSON
+  
+  setId           String
+  setName         String
+  number          String
+  artist          String?
+  rarity          String?
+  flavorText      String?
+  
+  smallImage      String?
+  largeImage      String?
+  
+  prices          String? // Stored as JSON string (tcgplayer/cardmarket data)
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([name])
+  @@index([number])
+}

@@ -1,0 +1,18 @@
+{
+  "name": "package.json",
+  "path": "package.json",
+  "sha": "6e744e02766e9960116fbaef54c6ba438f136399",
+  "size": 919,
+  "url": "https://api.github.com/repos/setharterburn-arch/TCG-gemini/contents/package.json?ref=main",
+  "html_url": "https://github.com/setharterburn-arch/TCG-gemini/blob/main/package.json",
+  "git_url": "https://api.github.com/repos/setharterburn-arch/TCG-gemini/git/blobs/6e744e02766e9960116fbaef54c6ba438f136399",
+  "download_url": "https://raw.githubusercontent.com/setharterburn-arch/TCG-gemini/main/package.json",
+  "type": "file",
+  "content": "ewogICJuYW1lIjogInRjZy1zY2FubmVyIiwKICAidmVyc2lvbiI6ICIwLjEu\nMCIsCiAgInByaXZhdGUiOiB0cnVlLAogICJzY3JpcHRzIjogewogICAgImRl\ndiI6ICJuZXh0IGRldiAtLWV4cGVyaW1lbnRhbC1odHRwcyIsCiAgICAiYnVp\nbGQiOiAibmV4dCBidWlsZCIsCiAgICAic3RhcnQiOiAibmV4dCBzdGFydCIs\nCiAgICAibGludCI6ICJuZXh0IGxpbnQiLAogICAgInBvc3RpbnN0YWxsIjog\nInByaXNtYSBnZW5lcmF0ZSIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAg\nICAiQGdvb2dsZS9nZW5lcmF0aXZlLWFpIjogIl4wLjI0LjEiLAogICAgIkBw\ncmlzbWEvY2xpZW50IjogIl41LjIyLjAiLAogICAgIkBwcmlzbWEvZXh0ZW5z\naW9uLWFjY2VsZXJhdGUiOiAiXjMuMC4xIiwKICAgICJheGlvcyI6ICJeMS4x\nMy4yIiwKICAgICJiY3J5cHRqcyI6ICJeMy4wLjMiLAogICAgImpzb253ZWJ0\nb2tlbiI6ICJeOS4wLjMiLAogICAgIm5leHQiOiAiMTUuMC4zIiwKICAgICJw\ncmlzbWEiOiAiXjUuMjIuMCIsCiAgICAicmVhY3QiOiAiMTkuMC4wLXJjLTY2\nODU1Yjk2LTIwMjQxMTA2IiwKICAgICJyZWFjdC1kb20iOiAiMTkuMC4wLXJj\nLTY2ODU1Yjk2LTIwMjQxMTA2IiwKICAgICJyZWFjdC13ZWJjYW0iOiAiXjcu\nMi4wIgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJAdHlwZXMv\nbm9kZSI6ICJeMjAiLAogICAgIkB0eXBlcy9yZWFjdCI6ICJeMTkiLAogICAg\nIkB0eXBlcy9yZWFjdC1kb20iOiAiXjE5IiwKICAgICJhdXRvcHJlZml4ZXIi\nOiAiXjEwLjQuMjMiLAogICAgImVzbGludCI6ICJeOSIsCiAgICAiZXNsaW50\nLWNvbmZpZy1uZXh0IjogIjE2LjAuMTAiLAogICAgInBvc3Rjc3MiOiAiXjgu\nNS42IiwKICAgICJ0YWlsd2luZGNzcyI6ICJeMy40LjE5IiwKICAgICJ0eXBl\nc2NyaXB0IjogIl41IgogIH0KfQ==\n",
+  "encoding": "base64",
+  "_links": {
+    "self": "https://api.github.com/repos/setharterburn-arch/TCG-gemini/contents/package.json?ref=main",
+    "git": "https://api.github.com/repos/setharterburn-arch/TCG-gemini/git/blobs/6e744e02766e9960116fbaef54c6ba438f136399",
+    "html": "https://github.com/setharterburn-arch/TCG-gemini/blob/main/package.json"
+  }
+}
